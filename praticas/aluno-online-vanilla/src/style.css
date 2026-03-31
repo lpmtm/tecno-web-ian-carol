@@ -22,6 +22,7 @@ aside {
   border-right: 1px solid #e0e0e0;
 }
 
+/* Estilo do Logo/Título na Sidebar */
 aside header {
   display: flex;
   align-items: center;
